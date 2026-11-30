@@ -1,9 +1,9 @@
 ---
 name: "@actions/http-client"
-version: 4.0.0
+version: 4.0.1
 type: npm
-summary: Actions Http Client
-homepage: https://github.com/actions/toolkit/tree/main/packages/http-client
+summary:
+homepage:
 license: other
 licenses:
 - sources: LICENSE
